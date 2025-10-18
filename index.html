@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lidzy</title>
+  <style>
+    /* quase nada: só largura e um monospace para vibe "terminal" */
+    body { margin: 16px; max-width: 760px; }
+    .time { font-size: 28px; font-weight: bold; }
+    .big { font-size: 28px; font-weight: bold; }
+    iframe { border: 0; }
+  </style>
+</head>
+<body>
+  <div class="time" id="time">--:--</div>
+
+  <p>a web devia ser texto e links. o resto é vaidade.</p>
+
+  <p>não uso frameworks, uso a cabeça.</br>
+  não aprendo por hype, aprendo por necessidade.</br>
+  não estou aqui para parecer inteligente.</p>
+
+  <p>este é o meu github <a href="https://github.com/lidzyy">github</a></p>
+
+  <p>Projetos:<br>
+  oddsbot — mede o caos das apostas e tenta encontrar lógica onde não devia haver nenhuma.<br>
+  rehab — juntar tijolos e automação. foco em investimento imobiliario<br>
+  scripts — pequenos hacks que me poupam tempo e paciência.
+  </p>
+
+  <p class="big"><a href="https://www.linkedin.com/in/luis-goncalves-fc/">FOLLOW ME ON LINKEDIN</a></p>
+
+  <iframe src="https://www.youtube.com/embed/Iq1nrl69BdI?si=t1cHT8AdtzRPiwne" title="Vídeo sobre racionalismo vs empirismo" allowfullscreen></iframe>  
+
+  <p><b>Notas:</b><br>
+  quanto mais linhas de código, menos entendes o que fizeste.<br>
+  a IA não vai substituir ninguém. só vai expor quem já era automatizável.<br>
+  a beleza do código está no que não precisas escrever.</br>
+a dúvida é a forma mais pura de respeito pela realidade.
+  </p>
+
+  <script>
+    function pad(n){ return n < 10 ? '0'+n : n }
+    function updateTime(){
+      var d = new Date();
+      document.getElementById('time').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    }
+    updateTime(); setInterval(updateTime, 10000);
+  </script>
+</body>
+</html>
+
